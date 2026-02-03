@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: blissful-euclid-ca5ca7823c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: blissful-euclid-ca5ca7823c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
